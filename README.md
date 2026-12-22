@@ -2,7 +2,7 @@
 
 # Wheelback
 
-Menu bar utility for Alex's Bluetooth Logitech MX Master 3S. The filled mouse means
+Menu bar utility for the Bluetooth Logitech MX Master 3S. The filled mouse means
 reversal is enabled. Open the menu for the status, a count since launch, Pause and Quit.
 Scroll with the top wheel to increase the count. Trackpad gestures and the thumb
 wheel alone should leave it unchanged.
@@ -43,10 +43,4 @@ launchctl bootout "gui/$UID/sh.mclean.Wheelback"
 rm ~/Library/LaunchAgents/sh.mclean.Wheelback.plist
 ```
 
-Move the app to Trash. To restore the previous LinearMouse setup on this Mac:
-
-```sh
-cd ~/Library/LaunchAgents
-mv local.alex.linearmouse.plist.disabled local.alex.linearmouse.plist
-launchctl bootstrap "gui/$UID" "$PWD/local.alex.linearmouse.plist"
-```
+Move the app to Trash.
