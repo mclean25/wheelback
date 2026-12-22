@@ -1,0 +1,5 @@
+Package {
+    name: "wheelback"
+    version: "0.1.0"
+    ffi: Ffi { symbols: ["wb_matches", "wb_reverse"] }
+}

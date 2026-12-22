@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>sh.mclean.Wheelback</string>
+  <key>CFBundleName</key><string>Wheelback</string>
+  <key>CFBundleIconFile</key><string>Wheelback.icns</string>
+  <key>CFBundleExecutable</key><string>Wheelback</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>LSUIElement</key><true/>
+  <key>LSMultipleInstancesProhibited</key><true/>
+  <key>NSAccessibilityUsageDescription</key><string>Reverse vertical scroll wheel events from your Bluetooth MX Master 3S.</string>
+</dict></plist>
